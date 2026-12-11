@@ -17,6 +17,7 @@ I'm passionate about learning, solving technical problems, and growing into a cy
 - Continuous Learning
 - Artificial Intelligence
 - Cybersecurity
+- Software Development
 - Learning New Technologies
 
 
@@ -46,7 +47,6 @@ A junior SOC analyst walkthrough of a phishing-led credential abuse incident at 
 **LinkedIn:** https://www.linkedin.com/in/thenjiswa-zulu-940218229/
 
 **Email:** Thenjiswazulu26@gmail.com
-
 
 
 ⭐️ Thanks for stopping by my profile!
